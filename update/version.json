@@ -1,5 +1,5 @@
 {
-    "version":  "1.6.2",
+    "version":  "1.6.4",
     "notes":  "",
     "files":  [
                   {
@@ -53,8 +53,8 @@
                   {
                       "path":  "Mural.exe",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Mural.exe",
-                      "sha256":  "6eb0ecceed5ece4ffff8f5e1f68f6a2c65216a2dca8b4148f833f4c3032f80f6",
-                      "size":  25505792
+                      "sha256":  "bbe26e06a29add9acd22685a714489c43a23ea5be8f4fc4dbca4a9aef8dac84d",
+                      "size":  25501696
                   },
                   {
                       "path":  "Twisted icons/Astro.png",
@@ -265,6 +265,18 @@
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Twisted%20icons/Twisted_Astro_Full_Render.png",
                       "sha256":  "5c6d072142d266007ecffb5e7073e251821b91046cccfe4a4f3b9b85d5ef2332",
                       "size":  228076
+                  },
+                  {
+                      "path":  "Twisted icons/Dioda.png",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Twisted%20icons/Dioda.png",
+                      "sha256":  "5bd0d94936b598f5abc7bf434f6d04cd5fa8fa0f926a807a442e9248e1876fd7",
+                      "size":  509893
+                  },
+                  {
+                      "path":  "Twisted icons/Dessa.png",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Twisted%20icons/Dessa.png",
+                      "sha256":  "011157375d4a431a1981c7865b49137b1e5e90bc82770ab7396ee383288de235",
+                      "size":  518566
                   },
                   {
                       "path":  "Item Icons/Ornaments.png",

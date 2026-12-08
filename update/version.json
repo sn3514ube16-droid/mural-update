@@ -1,5 +1,5 @@
 {
-    "version":  "1.7.5",
+    "version":  "1.7.6",
     "notes":  "",
     "files":  [
                   {
@@ -53,8 +53,8 @@
                   {
                       "path":  "Mural.exe",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Mural.exe",
-                      "sha256":  "38525b7da08c4d0477e6699628d575712e8b66ac770fc8e9ef40fe414506d1fd",
-                      "size":  36632064
+                      "sha256":  "c78d22dba806943177ea2d14e729761b23c7236db69466c1ace9857165e91dd2",
+                      "size":  36633088
                   },
                   {
                       "path":  "Twisted icons/Astro.png",

@@ -1,5 +1,5 @@
 {
-    "version":  "1.7.7",
+    "version":  "1.7.8",
     "notes":  "",
     "files":  [
                   {
@@ -53,7 +53,7 @@
                   {
                       "path":  "Mural.exe",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Mural.exe",
-                      "sha256":  "f054c5fb12527520e3f9d92426f9c9d7c7e63fa830825d20ed3990a78da99601",
+                      "sha256":  "6fdf0144ef1f4a9b731a98f100c12e374aa29021a1bb0f1ebfd5ee2757d684b1",
                       "size":  36633088
                   },
                   {

@@ -1,5 +1,5 @@
 {
-    "version":  "2.0.1",
+    "version":  "2.0.2",
     "notes":  "",
     "files":  [
                   {
@@ -51,6 +51,18 @@
                       "size":  48519
                   },
                   {
+                      "path":  "ucrtbased.dll",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/ucrtbased.dll",
+                      "sha256":  "5066317e01a20824840a5d6752dd43c1d8f9895e283ee1a52c04680566bb6ed0",
+                      "size":  2120024
+                  },
+                  {
+                      "path":  "vcruntime140d.dll",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/vcruntime140d.dll",
+                      "sha256":  "48115cb5e856efed95e29a5ad96e0562268c744c4afb917c13e5ffbdd70638da",
+                      "size":  184320
+                  },
+                  {
                       "path":  "GlockLauncher.exe",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/GlockLauncher.exe",
                       "sha256":  "edf2c40ece1678dc7b994b3746ae2e02125fa0d4d61c7eec809416853a82884d",
@@ -71,8 +83,8 @@
                   {
                       "path":  "Mural.exe",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Mural.exe",
-                      "sha256":  "df70998e1da9727c38edb947ec8788ec4847050546280b1e08d4e53afbb6fa68",
-                      "size":  36528640
+                      "sha256":  "ea26a117c28d8b9fe9d821ad05a716aa4bd6ea003053c92547a75be62dce2bf7",
+                      "size":  36529664
                   },
                   {
                       "path":  "Twisted icons/Astro.png",

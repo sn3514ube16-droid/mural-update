@@ -1,0 +1,4 @@
+pid=19104
+stage=main_loop
+uptime_ms=70672
+ver=1.9.5

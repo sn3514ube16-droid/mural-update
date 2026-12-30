@@ -1,5 +1,5 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.6",
   "notes": "",
   "files": [
     {
@@ -53,8 +53,8 @@
     {
       "path": "Mural.exe",
       "url": "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Mural.exe",
-      "sha256": "70e3c6f7671a1fa608b518b071b82caf82ce137a7387f0f20f8fd9c74b181269",
-      "size": 36805120
+      "sha256": "bfdbb162930528567eb23e3245cb39093dbdd8e9f7428d388357733fb4a7012e",
+      "size": 36806144
     },
     {
       "path": "pebble.png",

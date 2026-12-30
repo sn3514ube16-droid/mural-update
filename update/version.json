@@ -1,5 +1,5 @@
 {
-  "version": "2.0.5",
+  "version": "2.0.6",
   "notes": "",
   "files": [
     {
@@ -11,8 +11,8 @@
     {
       "path": "Glock.exe",
       "url": "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Glock.exe",
-      "sha256": "df70998e1da9727c38edb947ec8788ec4847050546280b1e08d4e53afbb6fa68",
-      "size": 36528640
+      "sha256": "bfdbb162930528567eb23e3245cb39093dbdd8e9f7428d388357733fb4a7012e",
+      "size": 36806144
     },
     {
       "path": "GlockLauncher.exe",

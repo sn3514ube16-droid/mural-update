@@ -76,7 +76,7 @@
                   },
                   {
                       "path":  "Glock.exe",
-                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Glock.exe",
+                      "url": "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Glock.exe",
                       "sha256": "8ba95609896aa1e25792698642313553202d98ea3a0338ef9c9afd1630cd1f9f",
                       "size": 36806144
                   },

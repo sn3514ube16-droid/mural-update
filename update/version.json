@@ -1,36 +1,18 @@
 {
-    "version":  "2.0.7",
+    "version":  "2.0.8",
     "notes":  "",
     "files":  [
-                  {
-                      "path":  "Glock.exe",
-                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Glock.exe",
-                      "sha256":  "15363d18c24198c0ca9baa1fc9ee5379ebf87b041de957096ea2ae8e49ec9c49",
-                      "size":  37250048
-                  },
-                  {
-                      "path":  "logo.png",
-                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/logo.png",
-                      "sha256":  "a0e9559f508ef08043125df561299a6aebed8ca3d8f6f0967ea8153bd51cde9f",
-                      "size":  7086
-                  },
-                  {
-                      "path":  "lua_chams.lua",
-                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/lua_chams.lua",
-                      "sha256":  "bbb7ea716d47ed6e6270746c6139359156c3462efad911a6c56a10d2e2b7ebcf",
-                      "size":  3478
-                  },
-                  {
-                      "path":  "pebble.png",
-                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/pebble.png",
-                      "sha256":  "543dac6eeb23ba3e815dab031d6d570a05ccaf7c2b64df648abeda702e16d061",
-                      "size":  48519
-                  },
                   {
                       "path":  "config.yml",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/config.yml",
                       "sha256":  "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
                       "size":  3
+                  },
+                  {
+                      "path":  "Glock.exe",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Glock.exe",
+                      "sha256":  "d75c94c44c69d1b87f046f2456c0e7dad296776e85fde4b965699ecc98304630",
+                      "size":  37250560
                   },
                   {
                       "path":  "GlockLauncher.exe",
@@ -189,22 +171,34 @@
                       "size":  52
                   },
                   {
+                      "path":  "logo.png",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/logo.png",
+                      "sha256":  "a0e9559f508ef08043125df561299a6aebed8ca3d8f6f0967ea8153bd51cde9f",
+                      "size":  7086
+                  },
+                  {
+                      "path":  "lua_chams.lua",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/lua_chams.lua",
+                      "sha256":  "bbb7ea716d47ed6e6270746c6139359156c3462efad911a6c56a10d2e2b7ebcf",
+                      "size":  3478
+                  },
+                  {
                       "path":  "moim.png",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/moim.png",
                       "sha256":  "0e1e9f009194e4149479717c60ec5fec7f16656d3de7cf451d7cdfeb276232d5",
                       "size":  233302
                   },
                   {
-                      "path":  "Mural.exe",
-                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Mural.exe",
-                      "sha256":  "8ba95609896aa1e25792698642313553202d98ea3a0338ef9c9afd1630cd1f9f",
-                      "size":  36806144
-                  },
-                  {
                       "path":  "mural_bg.png",
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/mural_bg.png",
                       "sha256":  "3205c5f91c65eb4c51ed8fa8d779af3e7b9ed318810cdedae41361abe8fd4f5d",
                       "size":  556234
+                  },
+                  {
+                      "path":  "pebble.png",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/pebble.png",
+                      "sha256":  "543dac6eeb23ba3e815dab031d6d570a05ccaf7c2b64df648abeda702e16d061",
+                      "size":  48519
                   },
                   {
                       "path":  "Pretendard-Regular.ttf",
@@ -703,6 +697,12 @@
                       "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/vcruntime140d.dll",
                       "sha256":  "48115cb5e856efed95e29a5ad96e0562268c744c4afb917c13e5ffbdd70638da",
                       "size":  184320
+                  },
+                  {
+                      "path":  "Mural.exe",
+                      "url":  "https://raw.githubusercontent.com/sn3514ube16-droid/mural-update/main/update/Mural.exe",
+                      "sha256":  "8ba95609896aa1e25792698642313553202d98ea3a0338ef9c9afd1630cd1f9f",
+                      "size":  36806144
                   }
               ]
 }
